@@ -3,11 +3,15 @@
   
 ### 📢 Contact for work
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danghoangnhan.1@gmail.com)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge&url=https://linkedin.com/in/daniel-du-4734081b8)](https://www.linkedin.com/in/daniel-du-4734081b8)
+[![Linkedin](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge&url=https://linkedin.com/in/danieldu2812)](https://www.linkedin.com/in/danieldu2812)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/nghongnhn)
 <br>
 
-Hi, I'm Daniel, a Computer Science student, passionate in solving real-world problems.
+Hi, I'm Daniel — **杜弘仁 / Hung-Jen Tu** in Chinese, **Đặng Hoàng Nhân** in Vietnamese, which is where the
+`danghoangnhan` handle comes from. My papers are bylined Hung-Jen Tu.
+
+AI Software Engineer at ThinkTron, working on satellite imagery detection, edge inference on Jetson,
+and Kubeflow-based MLOps. Still here for solving real-world problems.
 <br>
 
 [![GitRoll Profile Badge](https://gitroll.io/api/badges/profiles/v1/u0zzQ7uIWOJWEb6E9f1QTt9nPQQh1)](https://gitroll.io/profile/u0zzQ7uIWOJWEb6E9f1QTt9nPQQh1)
@@ -27,8 +31,8 @@ Hi, I'm Daniel, a Computer Science student, passionate in solving real-world pro
 
 <summary>📈 My GitHub Stats</summary>
 <p float="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=danghoangnhan&show_icons=true&theme=gotham" alt="DanielDu"  width="45%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danghoangnhan&layout=compact" alt="DanielDu"  width="45%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=danghoangnhan&show_icons=true&theme=gotham" alt="GitHub stats for danghoangnhan"  width="45%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danghoangnhan&layout=compact" alt="Most-used languages for danghoangnhan"  width="45%"/>
 </p>
 
 </br>
